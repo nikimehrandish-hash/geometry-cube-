@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آزمایشگاه سه‌بعدی هندسه | مکعب</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+:root{--navy:#17324d;--blue:#2878b8;--teal:#168b83;--paper:#f4f8fb;--ink:#203448}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#eaf3fa,#f8fbfd);font-family:Tahoma,Arial,sans-serif;color:var(--ink)}
+header{background:linear-gradient(110deg,#17324d,#236b91);color:white;padding:20px 16px;text-align:center}
+h1{font-size:clamp(21px,5vw,30px);margin:0 0 8px}
+header p{margin:0;color:#e5f2fa;font-size:14px}
+main{max-width:900px;margin:18px auto;padding:0 13px 28px}
+.panel{background:white;border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 5px 20px #17324d12}
+h2{font-size:19px;margin:0 0 12px;color:#1c5d83}
+model-viewer{width:100%;height:370px;background:radial-gradient(circle,#f7fbff,#e6f0f7);border-radius:14px;--poster-color:transparent}
+.ar-button{position:absolute;bottom:16px;left:16px;background:#168b83;color:white;border:0;border-radius:24px;padding:12px 17px;font-weight:bold;font-size:15px}
+.note{font-size:13px;line-height:1.9;color:#536779}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.stat{background:#eef6fb;border-radius:13px;padding:13px 8px;text-align:center}
+.stat strong{display:block;font-size:27px;color:#176a9b}
+.stat span{font-size:14px}
+.labels{display:flex;flex-wrap:wrap;gap:8px}
+.labels span{background:#e9f5f3;border:1px solid #c5e7e2;border-radius:20px;padding:8px 12px;font-size:14px}
+footer{text-align:center;color:#597084;font-size:12px;padding:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>آزمایشگاه سه‌بعدی هندسه</h1>
+<p>مکعب آموزشی | مشاهده، چرخش و واقعیت افزوده</p>
+</header>
+<main>
+<section class="panel">
+<h2>۱. مکعب را از همه طرف ببین</h2>
+<model-viewer src="data:model/gltf-binary;base64,Z2xURgIAAACEAwAAvAIAAEpTT057ImFzc2V0Ijp7InZlcnNpb24iOiIyLjAiLCJnZW5lcmF0b3IiOiJDaGF0R1BUIGVkdWNhdGlvbmFsIGN1YmUifSwic2NlbmUiOjAsInNjZW5lcyI6W3sibm9kZXMiOlswXX1dLCJub2RlcyI6W3sibWVzaCI6MH1dLCJtZXNoZXMiOlt7InByaW1pdGl2ZXMiOlt7ImF0dHJpYnV0ZXMiOnsiUE9TSVRJT04iOjB9LCJpbmRpY2VzIjoxLCJtYXRlcmlhbCI6MH1dfV0sIm1hdGVyaWFscyI6W3sicGJyTWV0YWxsaWNSb3VnaG5lc3MiOnsiYmFzZUNvbG9yRmFjdG9yIjpbMC4yLDAuNTUsMC44OCwxLjBdLCJtZXRhbGxpY0ZhY3RvciI6MC4wNSwicm91Z2huZXNzRmFjdG9yIjowLjU1fX1dLCJidWZmZXJzIjpbeyJieXRlTGVuZ3RoIjoxNzB9XSwiYnVmZmVyVmlld3MiOlt7ImJ1ZmZlciI6MCwiYnl0ZU9mZnNldCI6MCwiYnl0ZUxlbmd0aCI6OTYsInRhcmdldCI6MzQ5NjJ9LHsiYnVmZmVyIjowLCJieXRlT2Zmc2V0Ijo5OCwiYnl0ZUxlbmd0aCI6NzIsInRhcmdldCI6MzQ5NjN9XSwiYWNjZXNzb3JzIjpbeyJidWZmZXJWaWV3IjowLCJjb21wb25lbnRUeXBlIjo1MTI2LCJjb3VudCI6OCwidHlwZSI6IlZFQzMiLCJtaW4iOlstMC41LC0wLjUsLTAuNV0sIm1heCI6WzAuNSwwLjUsMC41XX0seyJidWZmZXJWaWV3IjoxLCJjb21wb25lbnRUeXBlIjo1MTIzLCJjb3VudCI6MzYsInR5cGUiOiJTQ0FMQVIiLCJtaW4iOlswXSwibWF4IjpbN119XX0grAAAAEJJTgAAAAC/AAAAvwAAAL8AAAA/AAAAvwAAAL8AAAA/AAAAPwAAAL8AAAC/AAAAPwAAAL8AAAC/AAAAvwAAAD8AAAA/AAAAvwAAAD8AAAA/AAAAPwAAAD8AAAC/AAAAPwAAAD8AAAAAAgABAAAAAwACAAQABQAGAAQABgAHAAAAAQAFAAAABQAEAAMABwAGAAMABgACAAAABAAHAAAABwADAAEAAgAGAAEABgAFAAAA" alt="مدل سه‌بعدی مکعب آبی" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" exposure="1" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto">
+<button slot="ar-button" class="ar-button">نمایش روی میز یا کف کلاس</button>
+</model-viewer>
+<p class="note">برای چرخاندن، انگشت را روی مکعب بکش. برای بزرگ‌نمایی، دو انگشت را باز و بسته کن. برای واقعیت افزوده، دکمه سبز را بزن و دوربین را آرام روی سطح حرکت بده.</p>
+</section>
+<section class="panel">
+<h2>۲. اجزای مکعب</h2>
+<div class="grid">
+<div class="stat"><strong>۶</strong><span>وجه</span></div>
+<div class="stat"><strong>۱۲</strong><span>یال</span></div>
+<div class="stat"><strong>۸</strong><span>رأس</span></div>
+</div>
+</section>
+<section class="panel">
+<h2>۳. واژه‌های هندسی</h2>
+<div class="labels">
+<span>وجه: سطح مربعی مکعب</span>
+<span>یال: محل برخورد دو وجه</span>
+<span>رأس: محل برخورد سه یال</span>
+<span>قاعده: یکی از دو وجه روبه‌رو</span>
+<span>ارتفاع: فاصلهٔ عمودی دو قاعده</span>
+</div>
+<p class="note">نکته: مکعب ۶ وجه مربعیِ مساوی، ۱۲ یال مساوی و ۸ رأس دارد. هر رأس محل برخورد سه یال است.</p>
+</section>
+<footer>تهیه و تنظیم: مریم افضلی مهر</footer>
+</main>
+</body>
+</html>
